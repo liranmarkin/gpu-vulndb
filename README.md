@@ -7,7 +7,7 @@
 **Every known vulnerability in the stack GPU datacenters run on - firmware to model serving.**
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fgpuvulndb.org&label=gpuvulndb.org&up_color=5a31d8)](https://gpuvulndb.org)
-![Entries](https://img.shields.io/badge/entries-8%2C489-5a31d8)
+![Entries](https://img.shields.io/badge/entries-8%2C492-5a31d8)
 [![Validation](https://github.com/liranmarkin/gpu-vulndb/actions/workflows/validate.yml/badge.svg)](https://github.com/liranmarkin/gpu-vulndb/actions/workflows/validate.yml)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-2b1663)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-2b1663)](LICENSE)
@@ -84,13 +84,13 @@ It is built for the people who operate this stack: GPU clouds, colocation datace
 
 ## 🧱 What's in scope
 
-**8,489 entries covering 8,511 distinct CVEs, spanning 2010 to 2026** - organized by the six layers of the stack, top to bottom:
+**8,492 entries covering 8,514 distinct CVEs, spanning 2010 to 2026** - organized by the six layers of the stack, top to bottom:
 
 | Layer | What it covers | Entries |
 | --- | --- | ---: |
-| `ai-serving` | Inference servers, training frameworks, model formats | 861 |
+| `ai-serving` | Inference servers, training frameworks, model formats | 862 |
 | `container-orchestration` | Container runtimes, Kubernetes, schedulers, service mesh | 887 |
-| `control-plane` | Cluster management, storage, CI/CD, observability | 1,581 |
+| `control-plane` | Cluster management, storage, CI/CD, observability | 1,583 |
 | `kernel-hypervisor` | Host kernel, userspace, virtualization, microcode | 2,065 |
 | `gpu-stack` | GPU drivers, firmware, CUDA, container toolkit, vGPU, ROCm, Gaudi | 1,434 |
 | `firmware-bmc-fabric` | BMC/IPMI/Redfish, BIOS/UEFI, NVLink, InfiniBand, DPUs, PDUs, cooling | 1,661 |
